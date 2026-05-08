@@ -1,0 +1,27 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #c9df8a;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+header, footer {
+    background-color: #234d20;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+#detalhes-container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #234d20;
+    padding: 25px;
+    border-radius: 15px;
+}
