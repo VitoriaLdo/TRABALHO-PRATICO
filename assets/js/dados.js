@@ -17,16 +17,16 @@ const data = {
     
     fotos: [
     {
-      titulo: "Edição clássica",
+      titulo: "Edição de Luxo",
       imagem: "assets/img/dom-casmurro.webp"
     },
     {
-      titulo: "Livro aberto",
-      imagem: "assets/img/dom-casmurro.webp"
+      titulo: "Edição Clássica",
+      imagem: "assets/img/dom-casmurro-1.jpeg"
     },
     {
-      titulo: "Coleção Machado de Assis",
-      imagem: "assets/img/dom-casmurro.webp"
+      titulo: "Edição exclusiva Amazon",
+      imagem: "assets/img/dom-casmurro-2.jpeg"
     }
   ]
 },
@@ -42,20 +42,20 @@ const data = {
       autor: "George Orwell",
       ano: 1949,
       paginas: 328,
-      editora: "Companhia das Letras",
+      editora: "Principis",
 
       fotos: [
     {
-      titulo: "Edição clássica",
+      titulo: "Edição de Luxo",
+      imagem: "assets/img/1984-1.jpeg"
+    },
+    {
+      titulo: "Edição Clássica",
       imagem: "assets/img/1984.jpg"
     },
     {
-      titulo: "Livro aberto",
-      imagem: "assets/img/1984.jpg"
-    },
-    {
-      titulo: "Coleção Machado de Assis",
-      imagem: "assets/img/1984.jpg"
+      titulo: "Edição Companhia das Letras",
+      imagem: "assets/img/1984-2.jpeg"
     }
   ]
     },
@@ -75,16 +75,16 @@ const data = {
 
       fotos: [
     {
-      titulo: "Edição clássica",
+      titulo: "Edição de Luxo",
+      imagem: "assets/img/harry-potter-1.jpeg"
+    },
+    {
+      titulo: "Edição Clássica",
       imagem: "assets/img/harry-potter.jpg"
     },
     {
-      titulo: "Livro aberto",
-      imagem: "assets/img/harry-potter.jpg"
-    },
-    {
-      titulo: "Coleção Machado de Assis",
-      imagem: "assets/img/harry-potter.jpg"
+      titulo: "Edição Comemorativa",
+      imagem: "assets/img/harry-potter-2.jpeg"
     }
   ]
     },
@@ -104,16 +104,16 @@ const data = {
 
       fotos: [
     {
-      titulo: "Edição clássica",
+      titulo: "Edição Capitulo extra",
+      imagem: "assets/img/novembro-9-1.jpeg"
+    },
+    {
+      titulo: "Edição Clássica",
       imagem: "assets/img/novembro-9.jpg"
     },
     {
-      titulo: "Livro aberto",
-      imagem: "assets/img/novembro-9.jpg"
-    },
-    {
-      titulo: "Coleção Machado de Assis",
-      imagem: "assets/img/novembro-9.jpg"
+      titulo: "Edição em Inglês",
+      imagem: "assets/img/novembro-9-2.jpeg"
     }
   ]
     },
@@ -133,16 +133,16 @@ const data = {
 
       fotos: [
     {
-      titulo: "Edição clássica",
+      titulo: "Edição Comemorativa",
+      imagem: "assets/img/o-hobbit-1.jpeg"
+    },
+    {
+      titulo: "Edição Clássica",
       imagem: "assets/img/o-hobbit.jpg"
     },
     {
-      titulo: "Livro aberto",
-      imagem: "assets/img/o-hobbit.jpg"
-    },
-    {
-      titulo: "Coleção Machado de Assis",
-      imagem: "assets/img/o-hobbit.jpg"
+      titulo: "Edição em Quadrinhos",
+      imagem: "assets/img/o-hobbit-2.jpeg"
     }
   ]
     },
@@ -162,16 +162,16 @@ const data = {
 
       fotos: [
     {
-      titulo: "Edição clássica",
+      titulo: "Edição de Luxo",
+      imagem: "assets/img/o-morro-dos-ventos-uivantes-1.jpeg"
+    },
+    {
+      titulo: "Edição Clássica",
       imagem: "assets/img/o-morro-dos-ventos-uivantes.jpg"
     },
     {
-      titulo: "Livro aberto",
-      imagem: "assets/img/o-morro-dos-ventos-uivantes.jpg"
-    },
-    {
-      titulo: "Coleção Machado de Assis",
-      imagem: "assets/img/o-morro-dos-ventos-uivantes.jpg"
+      titulo: "Edição de Bolso",
+      imagem: "assets/img/o-morro-dos-ventos-uivantes-2.jpeg"
     }
   ]
     },
@@ -191,16 +191,16 @@ const data = {
 
       fotos: [
     {
-      titulo: "Edição clássica",
+      titulo: "Edição de Luxo",
       imagem: "assets/img/os-miseraveis.jpg"
     },
     {
-      titulo: "Livro aberto",
+      titulo: "Edição Clássica",
       imagem: "assets/img/os-miseraveis.jpg"
     },
     {
-      titulo: "Coleção Machado de Assis",
-      imagem: "assets/img/os-miseraveis.jpg"
+      titulo: "Edição Exclusiva Amazon",
+      imagem: "assets/img/os-miseraveis-1.jpeg"
     }
   ]
     },
@@ -220,16 +220,16 @@ const data = {
 
       fotos: [
     {
-      titulo: "Edição clássica",
+      titulo: "Edição de Luxo",
+      imagem: "assets/img/o-alquimista-1.jpeg"
+    },
+    {
+      titulo: "Edição Clássica",
       imagem: "assets/img/o-alquimista.jpg"
     },
     {
-      titulo: "Livro aberto",
-      imagem: "assets/img/o-alquimista.jpg"
-    },
-    {
-      titulo: "Coleção Machado de Assis",
-      imagem: "assets/img/o-alquimista.jpg"
+      titulo: "Edição de Bolso",
+      imagem: "assets/img/o-alquimista-2.jpeg"
     }
   ]
     }
