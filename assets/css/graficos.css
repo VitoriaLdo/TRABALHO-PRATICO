@@ -70,13 +70,13 @@ header {
     font-size:2rem;
 }
 
-.grafico-box {
-    background:white;
-    padding:30px;
-    border-radius:20px;
-    box-shadow:0 4px 12px rgba(0,0,0,0.08);
-    max-width:900px;
-    margin:auto;
+.grafico-box{
+background:white;
+padding:20px;
+border-radius:20px;
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+max-width:500px;
+margin:auto;
 }
 
 footer {
