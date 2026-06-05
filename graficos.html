@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estatísticas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/graficos.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+<header>
+    <div class="container cabecalho">
+        <a href="index.html" class="logo">🦉 VLY Livros</a>
+        <a href="index.html" class="voltar">Voltar</a>
+    </div>
+</header>
+
+<main class="container">
+    <h1 class="titulo">Estatísticas da Biblioteca</h1>
+
+    <div class="cards">
+        <div class="card-info">
+            <h2 id="totalLivros"></h2>
+            <p>Total de Livros</p>
+        </div>
+
+        <div class="card-info">
+            <h2 id="estoque"></h2>
+            <p>Em Estoque</p>
+        </div>
+
+        <div class="card-info">
+            <h2 id="indisponiveis"></h2>
+            <p>Indisponíveis</p>
+        </div>
+    </div>
+
+    <div class="grafico-box">
+        <canvas id="graficoCategorias"></canvas>
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 - Vitória Letícia de Oliveira</p>
+</footer>
+
+<script src="assets/js/dados.js"></script>
+<script src="assets/js/graficos.js"></script>
+
+</body>
+</html>
